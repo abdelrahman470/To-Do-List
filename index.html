@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+    <div class="body_contain">
+        <h1 class="main_h1 bf">To-Do List</h1>
+        <div class="container col-md-5">
+            <div class="card">
+                <div class="card-body">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Task here...">
+                    </div>
+                    <div class="d-grid">
+                        <button id="btn" class="btnn">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h1 class="main_h1">Your Tasks</h1>
+
+        <div class="container col-md-5">
+            <div class="card">
+                <div class="card-body">
+                    <div class="tasks">
+                        <div id="no_task" class="alert alert-danger fw-bold">
+                            No Tasks Yet !
+                        </div>
+                        <div id="new_tasks" class="new_tasks"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

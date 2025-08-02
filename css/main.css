@@ -1,0 +1,124 @@
+body {
+    background: #010A0F;
+    background: linear-gradient(90deg, rgba(1, 10, 15, 1) 0%, rgba(7, 37, 56, 1) 85%, rgba(7, 37, 56, 1) 100%);
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* custome styles */
+.none {
+    display: none;
+}
+
+/* custome styles */
+
+.body_contain {
+    margin: auto;
+    max-width: 1700px;
+}
+
+.main_h1 {
+    position: relative;
+    margin: 30px auto;
+    max-width: 350px;
+    text-align: center;
+    max-lines: 39px;
+    color: rgb(155, 176, 188);
+}
+
+.bf::after {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    display: inline-block;
+    width: 65px;
+    height: 2px;
+    content: '';
+    background-color: rgb(34, 87, 119);
+    border: 5px;
+    border-radius: 100%;
+}
+
+.bf::before {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    display: inline-block;
+    width: 65px;
+    height: 2px;
+    content: '';
+    background-color: rgb(34, 87, 119);
+    border: 5px;
+    border-radius: 100%;
+}
+
+@media (max-width: 480px) {
+    .bf::before {
+        left: 9%;
+    }
+
+    .bf::after {
+        right: 9%;
+    }
+}
+
+
+.card {
+    background-color: rgb(15, 48, 68);
+    padding: 10px 0px;
+    box-shadow: 1px 5px 5px black;
+}
+
+input {
+    color: rgb(221, 221, 221) !important;
+    background-color: rgb(18, 68, 99) !important;
+    border: 0 !important;
+}
+
+input::placeholder {
+    color: rgb(65, 179, 250) !important;
+
+}
+
+.btnn {
+    background-color: rgba(7, 37, 56, 1);
+    color: aliceblue;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 5px;
+    border: 0px;
+    border-radius: 8px;
+}
+
+.alert_Custom {
+    background-color: rgb(28, 102, 148);
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    padding-right: 40px;
+}
+
+.fa-circle-check {
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.check_icon {
+    color: #010A0F;
+}
+
+.check_text {
+    text-decoration: line-through;
+}
+
+.alert_Custom .fa-trash {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.bg {
+    background-color: green;
+}
